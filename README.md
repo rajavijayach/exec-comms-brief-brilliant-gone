@@ -28,4 +28,10 @@ All credit for the ideas goes to them. This repo just packages them as a skill.
 - **Giving an update**: What changed? Why does it matter? What do I need? About 30 seconds.
 - **Rehearsal mode**: Claude plays the executive and scores your answers on Brief / Brilliant / Gone.
 
-When you give it a draft, it returns a diagnosis, a rewrite, an optional "brilliant" add-on, a closing line, and questions to sharpen it. It never invents numbers.
+When you give it a draft, it returns a diagnosis, a rewrite, an optional "brilliant" add-on, a closing line, and questions to sharpen it. If the draft is already strong, it says so and makes only light edits. It never invents numbers; it leaves placeholders like `[$X revenue]` for you to fill.
+
+It can also keep a short profile of each executive you work with (priorities, decision style, topics to avoid) in a file you name, so later drafts are tailored without re-asking.
+
+## When it triggers
+
+Anything aimed at a senior decision-maker (CEO, CTO, VP, director, skip-level, board): budget or approval asks, status updates, Slack or email to leadership, or prep for an exec review. You don't need to say "executive"; "make this tighter before I send it to my VP" works. It stays out of general concision or tone edits where the reader isn't a senior leader.
